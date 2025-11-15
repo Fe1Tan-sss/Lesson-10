@@ -1,0 +1,28 @@
+body {
+  margin: 0;
+  background: #1f2a34;
+  color: white;
+  font-family: Arial, sans-serif;
+  padding: 40px;
+}
+
+/* Картинка логотипу */
+.logo {
+  display: block;
+  width: 120px;      /* можна змінити */
+  margin: 0 auto 20px;
+  opacity: 0.3;      /* напівпрозора як на слайді */
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+pre {
+  background: #0f171d;
+  padding: 15px;
+  border-radius: 8px;
+  white-space: pre-line;
+  margin-bottom: 30px;
+}
