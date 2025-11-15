@@ -6,12 +6,11 @@ body {
   padding: 40px;
 }
 
-/* Картинка логотипу */
 .logo {
   display: block;
-  width: 120px;      /* можна змінити */
+  width: 120px;   
   margin: 0 auto 20px;
-  opacity: 0.3;      /* напівпрозора як на слайді */
+  opacity: 0.3;      
 }
 
 h1 {
